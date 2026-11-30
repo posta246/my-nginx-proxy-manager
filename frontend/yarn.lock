@@ -439,9 +439,9 @@
     jsbi "^4.3.0"
 
 "@kobalte/core@^0.13.14":
-  version "0.13.14"
-  resolved "https://registry.yarnpkg.com/@kobalte/core/-/core-0.13.14.tgz#6d46ada9a427e07f73fb61123a03220277a793d7"
-  integrity sha512-SBVB1lnvYbYt2x3t7fG0lo5fGLEbHQ6PII3NDPva8vD5e2v53On84ZVQiuIk0XI/55R4GQhden7Yem+R/XR8uQ==
+  version "0.13.15"
+  resolved "https://registry.yarnpkg.com/@kobalte/core/-/core-0.13.15.tgz#c16e2a7e8d4751aa7b301ada175689a3715754c9"
+  integrity sha512-pkTr1/2vEQQ39KHF+ukpcAwH4zaYEgfBrMftZ4rJ2o1u+b/WSrDlW7gtzM33lOR84jE9VOoh+qHrykqfgQ+HuA==
   dependencies:
     "@floating-ui/dom" "^1.5.1"
     "@internationalized/number" "^3.2.1"
@@ -452,9 +452,9 @@
     solid-prevent-scroll "^0.1.11"
 
 "@kobalte/utils@^0.9.2":
-  version "0.9.2"
-  resolved "https://registry.yarnpkg.com/@kobalte/utils/-/utils-0.9.2.tgz#cb4ccbbd93efda1f2e3602ffeec7fd8b58b69e7b"
-  integrity sha512-jRVXr+zsVHxzDXRoh+CDeXzvCsFJ6uiHhqqNQ26Cw9ZsZ3D6nqPUBt1gGVtj2ZPmRL3a9Uk1v8D1aJ8/I12Dow==
+  version "0.9.3"
+  resolved "https://registry.yarnpkg.com/@kobalte/utils/-/utils-0.9.3.tgz#8118f11d18d2d4d4a79df540fa137c7985505345"
+  integrity sha512-1YVpNSmfdlnMXEumsiKmkdsWDounMQLaY+L7pfMZ+bOGNLV1hSRNQsMJyl6ygARwt/eRgb2OdwtxzkNBHbeMBQ==
   dependencies:
     "@solid-primitives/event-listener" "^2.2.14"
     "@solid-primitives/keyed" "^1.2.0"
@@ -795,16 +795,16 @@
     "@popperjs/core" "^2.11.8"
 
 "@tabler/icons-react@^3.46.0":
-  version "3.53.0"
-  resolved "https://registry.yarnpkg.com/@tabler/icons-react/-/icons-react-3.53.0.tgz#60fdddc71ca555b86caa6a6dd642b46fc03f26a0"
-  integrity sha512-uaj3Pne8ULNIOhYYHCX1kK6q1AVzxB2qCoyRnb67Q36YTA+1ctSmrrzZS/VptG/OQWOsXYz4prA7lQMTG2llcw==
+  version "3.54.0"
+  resolved "https://registry.yarnpkg.com/@tabler/icons-react/-/icons-react-3.54.0.tgz#d0283a69f2d2ac0f8073c22a4f52f7c8fbc88a3f"
+  integrity sha512-KK6d4X2kBMma9IQ3MpVM6tTw/va3Zq0m1sG4ZvjnlhBNY8oQ9Slx8DmYf9AQbrG2B4f27LlR4tLM1T0sKopeHA==
   dependencies:
-    "@tabler/icons" "3.53.0"
+    "@tabler/icons" "3.54.0"
 
-"@tabler/icons@3.53.0":
-  version "3.53.0"
-  resolved "https://registry.yarnpkg.com/@tabler/icons/-/icons-3.53.0.tgz#4b7f1a2b25cda1197f514c080dbe2cf91bf31722"
-  integrity sha512-7V77PESErZob7+Ie4ibDs9tjRoMmZyjr3RpxRK3KLJejwggzxrkhVunbQ7xGYewjwdUyPc6dHpMvvft0prkkzQ==
+"@tabler/icons@3.54.0":
+  version "3.54.0"
+  resolved "https://registry.yarnpkg.com/@tabler/icons/-/icons-3.54.0.tgz#d7f2d310f368ef225b0639ab1acb7bfea3df01e2"
+  integrity sha512-Qak+rt5Q89k2fa5yQOE8IulUDoUJneuzEHMJ3NOQf5mvSnmlCY5xARiCi60ba4Doxqv+KbYOhzWtCauehEitBA==
 
 "@tanstack/match-sorter-utils@^9.1.2":
   version "9.2.6"
@@ -865,11 +865,11 @@
     "@tanstack/table-core" "9.3.1"
 
 "@tanstack/solid-virtual@^3.13.52":
-  version "3.13.55"
-  resolved "https://registry.yarnpkg.com/@tanstack/solid-virtual/-/solid-virtual-3.13.55.tgz#ffab382baf1b8a52951b0afdd0b1b4f20d81d182"
-  integrity sha512-Bkibpa1DLcd5/9LipoDcAoHfNvCzXLLftx962//3mF/ycv5tndzVoqRGN9YasDQ+Kf1GsyqfFAMq8I0fmPEBBQ==
+  version "3.13.58"
+  resolved "https://registry.yarnpkg.com/@tanstack/solid-virtual/-/solid-virtual-3.13.58.tgz#8e7d3fd6116cb83dccb71cf93d231db433f49cd5"
+  integrity sha512-7VxvbFNkK1efxQig1ciVCViyfB+UnF5S8naFQEKgVCkfMyPvjNjy5yRALi6xCgQfS9OWRbg9gSrYAxQ4OYlblw==
   dependencies:
-    "@tanstack/virtual-core" "3.19.13"
+    "@tanstack/virtual-core" "3.19.16"
 
 "@tanstack/store@0.11.3", "@tanstack/store@^0.11.2":
   version "0.11.3"
@@ -883,10 +883,10 @@
   dependencies:
     "@tanstack/store" "^0.11.2"
 
-"@tanstack/virtual-core@3.19.13":
-  version "3.19.13"
-  resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.19.13.tgz#1c83c19678549bea0b01fba48e385da049bd21e7"
-  integrity sha512-CyCvMm7m5JuvPW6eMPZkZBZk6diySrlUQNNRpQPiEnh2vakyghx82Hw3wW2THFUsl6xJ6uM4lSUaiA2T0oYW8w==
+"@tanstack/virtual-core@3.19.16":
+  version "3.19.16"
+  resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.19.16.tgz#51f3e45201725cc85bff42c8d7a80a78e9c2a5ef"
+  integrity sha512-bdHBFIYGLvR/yb7slnoR+PdbgxBnLG2emsjxpOrXBbY9scz6hNyCYJqA2oXEF/xOYcy8iyxO413qMgBbwkBjmQ==
 
 "@testing-library/dom@^10.4.1":
   version "10.4.2"
@@ -2902,9 +2902,9 @@ solid-transition-group@^0.2.3:
     "@solid-primitives/transition-group" "^1.0.2"
 
 "source-map-js@>=0.6.2 <2.0.0", source-map-js@^1.2.4:
-  version "1.2.4"
-  resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.2.4.tgz#b9303bf27115446da5e6ca3a4a2ee3e9f7b69633"
-  integrity sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/source-map-js/-/source-map-js-1.3.0.tgz#4456112bd033ae3ed9feaa584bec4f08a409b727"
+  integrity sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==
 
 source-map@^0.5.7:
   version "0.5.7"
