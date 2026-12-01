@@ -292,9 +292,9 @@ bare-buffer@^3.0.0:
   integrity sha512-J7JAMtFcCrE9/5BtnexA+iyxoZB23YYmY0UHxtAyYMt531pex700+phkJ0ofqczoJAzBYVo10ZivEkKgq/7dSQ==
 
 bare-events@^2.5.4, bare-events@^2.7.0:
-  version "2.10.2"
-  resolved "https://registry.yarnpkg.com/bare-events/-/bare-events-2.10.2.tgz#966398edb0b7572d95f63b21c1f23b00816710f0"
-  integrity sha512-0ztZmAVHMID0CDy0ubK19kSKm6SmCGkeQbefrl9EIKn/rU6RmbtSMRvxtGaq+1oWyRlZIsQPmLMpotluyOSazg==
+  version "2.10.3"
+  resolved "https://registry.yarnpkg.com/bare-events/-/bare-events-2.10.3.tgz#e3422a9e7e2fe5a99cc3b7a29c12401f0a89ccb2"
+  integrity sha512-FA6flBh37AHHzhKco3xneGIfGYaMiPw1D5mn7SlWkqV/QLLqi46ZOSzULnaiATntxshiB1OAdte+B1bHnIw38Q==
 
 bare-fs@^4.8.2:
   version "4.8.8"
@@ -1920,9 +1920,9 @@ querystring@0.2.0:
   integrity sha512-X/xY82scca2tau62i9mDyU9K+I+djTMUsvwf7xnUX5GLvVzgJybOJf4Y6o9Zx3oJK/LSXg5tTZBjwzqVPaPO2g==
 
 quickjs-wasi@^3.0.0:
-  version "3.7.0"
-  resolved "https://registry.yarnpkg.com/quickjs-wasi/-/quickjs-wasi-3.7.0.tgz#9b770923be9dfd4fc47b38565a2d071dab653249"
-  integrity sha512-6nOShBtCglrQL6yH+hptIfEdA1WlSmvY/Mm5Ypn9IvtsaDsrYIg8x+xoIXQt02w66a0f1eLTAj1lhfgAbJ4WVw==
+  version "3.7.1"
+  resolved "https://registry.yarnpkg.com/quickjs-wasi/-/quickjs-wasi-3.7.1.tgz#ba39cb3daab3165127dad478b1859d41c6f5ddbd"
+  integrity sha512-AvvDOUb3vKb58DvoR3CdzbstkgKyJEnIbGWSACDfN/2KoSGIGnqEVC2/7XNF4erCPs3i6sHtJO9xFWzIMb8R/Q==
 
 range-parser@^1.2.1:
   version "1.3.0"
@@ -2204,9 +2204,9 @@ split2@^4.1.0:
   integrity sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==
 
 sql-escaper@^1.10.0:
-  version "1.10.0"
-  resolved "https://registry.yarnpkg.com/sql-escaper/-/sql-escaper-1.10.0.tgz#ab404ae5dd98673f680f1b47d467f37f56b00378"
-  integrity sha512-VUdatKvOeFF4AWButQ2W0PhQ0qM2Umd30K4FojOsl/7NpW0Wu0NhRbzIQGoP+/4tjgjuXeGei+WZ6mvCTajcvw==
+  version "1.10.1"
+  resolved "https://registry.yarnpkg.com/sql-escaper/-/sql-escaper-1.10.1.tgz#6cace55048acd67353bf1d9daa424b0cb253e163"
+  integrity sha512-NEyIQEAoIx5y2g5dsNvGdiVGpZce6PlGKusOF4dEYEZhZCLNrrKTBOFdUBLufCiun7mXwgyUd65jwsj1NRHBDg==
 
 sqlite3@^6.0.1:
   version "6.0.1"
