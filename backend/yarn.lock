@@ -321,9 +321,9 @@ bare-stream@^2.6.4:
     teex "^1.0.1"
 
 bare-url@^2.2.2:
-  version "2.5.8"
-  resolved "https://registry.yarnpkg.com/bare-url/-/bare-url-2.5.8.tgz#2e385d0a991252e90860705813ecbf98640b99a1"
-  integrity sha512-G5KTe5Bj6z5pqIxcn3lWlIFIv0rkXbccx0T0Xuf7t4RapfSWvFlcVbrwYXxFZ00PC4lp57OCIk6uXP/r3GbpDw==
+  version "2.6.0"
+  resolved "https://registry.yarnpkg.com/bare-url/-/bare-url-2.6.0.tgz#64eb2e8e393aa7b845485ea5832c5e7e382d72e5"
+  integrity sha512-9wIg3AZclU+4ZW+SWNr1PFKWQf07RgY5BuVulMo2Ycbi+rQ7ZsAtRwTHu/o/0i2wkqVhiw7KifMMPZeoHt2uyQ==
   dependencies:
     bare-buffer "^3.0.0"
     bare-path "^3.0.0"
@@ -2204,9 +2204,9 @@ split2@^4.1.0:
   integrity sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==
 
 sql-escaper@^1.10.0:
-  version "1.10.1"
-  resolved "https://registry.yarnpkg.com/sql-escaper/-/sql-escaper-1.10.1.tgz#6cace55048acd67353bf1d9daa424b0cb253e163"
-  integrity sha512-NEyIQEAoIx5y2g5dsNvGdiVGpZce6PlGKusOF4dEYEZhZCLNrrKTBOFdUBLufCiun7mXwgyUd65jwsj1NRHBDg==
+  version "1.10.2"
+  resolved "https://registry.yarnpkg.com/sql-escaper/-/sql-escaper-1.10.2.tgz#025f42bb13a97a6230c327d6f3228ea9109b3869"
+  integrity sha512-P6x6WD/wh6I/k95oEtSeblLcrO+h2zctqymOQkcUNj/Y1D5VEXpJY7qak1LvHnVRKFS12FyqiIgTWjYmmVe5SA==
 
 sqlite3@^6.0.1:
   version "6.0.1"
