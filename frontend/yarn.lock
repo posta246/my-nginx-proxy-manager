@@ -813,40 +813,40 @@
   dependencies:
     remove-accents "0.5.0"
 
-"@tanstack/query-core@5.108.4":
-  version "5.108.4"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.4.tgz#c1fcda6970a99b90b5a12598dd30e4f42bd0f440"
-  integrity sha512-2Ks5dlLWz4eXJrthOyG0qW3SLt3xx0RrQmAmN0rnmogiaaOYuWiAe6HAm9KE2b2v8nig+vraNz8fsfZ6fF6zFg==
+"@tanstack/query-core@5.108.6":
+  version "5.108.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.6.tgz#69c91eb2eafc6def4a250e3a36fe2e0caff488c0"
+  integrity sha512-HvF8gQzWHTd3rSQcY/0wa11qeeCXSd5AOiqzJGiE6tSnA81Y61/aEgt9j94FcBPscMNof+ViDnWPBCOOrxW2fw==
 
-"@tanstack/query-devtools@5.108.4":
-  version "5.108.4"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-devtools/-/query-devtools-5.108.4.tgz#980b9d00b1ebeceae282966f1e3c35b690f01a95"
-  integrity sha512-jSlDCeqn2mqxsGeey4qtFIQlxZNWaKVu1x0wTAf86654rHuh6RLikAFrcDpaQ1EIKUYuL1/FxQtrzfGpd7TeFw==
+"@tanstack/query-devtools@5.108.6":
+  version "5.108.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-devtools/-/query-devtools-5.108.6.tgz#ffb910f4fba82c4d42c4784f7bd528b5ca96f9b5"
+  integrity sha512-ZiUJ37P0Hv61wOffAYwtFb7XqMZd7m0jB0lvIlmtDd90Iaw07iaAGftv2qCyCNeTNOSZhKrejlvg5ClwGr6uQA==
   dependencies:
     "@kobalte/core" "^0.13.14"
     "@solid-primitives/keyed" "^1.5.3"
     "@solid-primitives/resize-observer" "^2.2.0"
     "@solid-primitives/storage" "^1.3.11"
     "@tanstack/match-sorter-utils" "^9.1.2"
-    "@tanstack/query-core" "5.108.4"
+    "@tanstack/query-core" "5.108.6"
     "@tanstack/solid-virtual" "^3.13.52"
     solid-js "^1.9.20"
     solid-transition-group "^0.2.3"
     superjson "^2.2.6"
 
 "@tanstack/react-query-devtools@^5.101.4":
-  version "5.108.4"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query-devtools/-/react-query-devtools-5.108.4.tgz#a54b1487b77ed5854f25a877413f14b704ef8b91"
-  integrity sha512-1JAqJUAot32ZL4b7bkDdhF94q6PTO3vLBikwqYjNt3Ou4bOrWSt/RxFJTk9ku8z4aBQYzQxPYGncmx8PBfq9og==
+  version "5.108.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-query-devtools/-/react-query-devtools-5.108.6.tgz#3e0b63fe74ac3c08007788a25bf267fe8cced2b4"
+  integrity sha512-x1wxYPfkcwzw1K7jUji3KqpZl4XloMuGw5WR1IcbjprsPohfRJJFyqA+TJo9Ej+r8aC8Ld+Sl5apHOzjt9CDMg==
   dependencies:
-    "@tanstack/query-devtools" "5.108.4"
+    "@tanstack/query-devtools" "5.108.6"
 
 "@tanstack/react-query@^5.102.8":
-  version "5.108.4"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.4.tgz#345d86ef70f229cd47e725591ad3300dc134b10a"
-  integrity sha512-GlTa94kfEKTVsbzXe58rFA3GZ0ZE7N1aFtbZAfOS3XxMv8YNn4C+8rsz40LorHLazdm5PsqCroWaYAR+ZkMXMQ==
+  version "5.108.6"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.6.tgz#a4d19904ee49696650973ba3deabfa7f6b042346"
+  integrity sha512-kPEd8Vx2KoF80G7PhIdTJ3FHGGLtg9lUgIH4E92HlxCCIit8sa3GuKejEo4V2jezU7ebv3rmRuKMinAYXz+jPA==
   dependencies:
-    "@tanstack/query-core" "5.108.4"
+    "@tanstack/query-core" "5.108.6"
 
 "@tanstack/react-store@^0.11.2":
   version "0.11.4"
@@ -2986,9 +2986,9 @@ tinybench@^2.9.0:
   integrity sha512-0+DUvqWMValLmha6lr4kD8iAMK1HzV0/aKnCtWb9v9641TnP/MFb7Pc2bxoxQjTXAErryXVgUOfv2YqNllqGeg==
 
 tinyexec@^1.0.2:
-  version "1.4.0"
-  resolved "https://registry.yarnpkg.com/tinyexec/-/tinyexec-1.4.0.tgz#00ebfefb08f1d608ccbf433743830dffe56c7dee"
-  integrity sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/tinyexec/-/tinyexec-1.5.0.tgz#93ea0df5bf7618c4fc1eec4ac431161358665fa3"
+  integrity sha512-3ceVRkbEofk74zXCqiwhSlbxt62E8qveDnmC7Fn1d9FZ1cIgk1/fcZWzq+vBpWg+GRpQ8jbzDCFS/ZasEbkp6w==
 
 tinyglobby@^0.2.15, tinyglobby@^0.2.17:
   version "0.2.17"
@@ -2999,9 +2999,9 @@ tinyglobby@^0.2.15, tinyglobby@^0.2.17:
     picomatch "^4.0.4"
 
 tinyrainbow@^3.1.0:
-  version "3.2.0"
-  resolved "https://registry.yarnpkg.com/tinyrainbow/-/tinyrainbow-3.2.0.tgz#f62df4fda24415b353c08b9c38934b4b13877655"
-  integrity sha512-LgO3D9yZJjApUiuUfl9iFAwrtaX4+lok3wJIqttGoKCHlWUqHqbQpnxCf82L8FjgKsh4iGo78hqJwgL8F6To2A==
+  version "3.2.1"
+  resolved "https://registry.yarnpkg.com/tinyrainbow/-/tinyrainbow-3.2.1.tgz#96fc4e55c76654019cb47799bd480f89959a2fa7"
+  integrity sha512-r3yUlyWK2Y942xGPwo7OOb0Qsb6/XtFfcyZxbCbvHjhg5BsyjbWwaWIrubnOprzT22aJQo5JgC4ChRlg6AscgA==
 
 tmp@^0.2.7:
   version "0.2.7"
