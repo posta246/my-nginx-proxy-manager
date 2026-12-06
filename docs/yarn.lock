@@ -1098,9 +1098,9 @@ superjson@^2.2.2:
     copy-anything "^4"
 
 tabbable@^6.4.0:
-  version "6.5.2"
-  resolved "https://registry.yarnpkg.com/tabbable/-/tabbable-6.5.2.tgz#5ef16ebfc9bb600ecb48dfb0e699ebf067ffe97e"
-  integrity sha512-XgdnB1nGU6KU4VgMnZPaZCx7M1hBrLyEiZYau2G2gq9UT0d7d4FUBlNX7vvPlm/B1vk1PjrzJBx9Lbv4fsqS9g==
+  version "6.5.3"
+  resolved "https://registry.yarnpkg.com/tabbable/-/tabbable-6.5.3.tgz#215502868b0b88c573815e49d5a7debf11c20b07"
+  integrity sha512-j4SIctxVKG30ZFqT+NETm1f6NS5fiE6WGCXvwvwnUTKB1GptoRzY1oHbBroG2B7aAalbCOVwXZouUXqgbwnEAQ==
 
 trim-lines@^3.0.0:
   version "3.0.1"
