@@ -1499,9 +1499,9 @@ negotiator@^1.0.0:
     content-type "^2.1.0"
 
 negotiator@~0.6.4:
-  version "0.6.4"
-  resolved "https://registry.yarnpkg.com/negotiator/-/negotiator-0.6.4.tgz#777948e2452651c570b712dd01c23e262713fff7"
-  integrity sha512-myRT3DiWPHqho5PrJaIRyaMv2kgYf0mUVgBNOYMuCH5Ki1yEiQaf/ZJuQ62nvpc44wL5WDbTX7yGJi1Neevw8w==
+  version "0.6.5"
+  resolved "https://registry.yarnpkg.com/negotiator/-/negotiator-0.6.5.tgz#d7756ed27fb0f22ee233eef86501f2004a760768"
+  integrity sha512-vW9jHoEh5h9LhFq1ty5UHkTKj41A4KXFxNhGt9NjLgftg+90zM0JztED16gRa9p+b/8R36ACwBTomlsQVgXnFQ==
 
 netmask@^2.0.2:
   version "2.1.2"
