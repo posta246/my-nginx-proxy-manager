@@ -59,11 +59,11 @@
   integrity sha512-AG+olLB+teKhkQ2WYJeaZqJwNLjtWTz1waQIP/tEYITzVzpdHLP7IXx2c/bH2JTsNCgvWlkqdCv91xcb8lul8Q==
 
 "@babel/parser@^7.27.2":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.17.tgz#23f02b48c533879bf26a076bdca9a6520d754468"
-  integrity sha512-I+0olVqWMm9bimQJc/5B3jn1nivNDXtnMtDVs07XdHzZLcWa2N/mlCTPmAsQg95QcKoXSuFD2Yz4fwdtoyk7DQ==
+  version "7.29.18"
+  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.18.tgz#206f34b823f2fe4f4d4b14bd4e65690bf76e44fb"
+  integrity sha512-4FReFlhYgNWMP0TtJaRKdaaARKakI6Gy6j47eOX5fEqVDO3UyftaxM9vHWvGLgWcX88sYJ8w+3ofHuBTrrpXDA==
   dependencies:
-    "@babel/types" "^7.29.17"
+    "@babel/types" "^7.29.18"
 
 "@babel/plugin-syntax-jsx@^7.27.1":
   version "7.29.17"
@@ -72,10 +72,10 @@
   dependencies:
     "@babel/helper-plugin-utils" "^7.29.17"
 
-"@babel/types@^7.29.17":
-  version "7.29.17"
-  resolved "https://registry.yarnpkg.com/@babel/types/-/types-7.29.17.tgz#b3b9489d437876ae8147ddaec07a3866c9cd1d35"
-  integrity sha512-kzo3lZUbI0gARA4QvhmOTH/aws2SrZ880ECQRIjPPSrdfBM0bZCkj1U7UN2fB0GNeXayqCiLVXa2+1jAhn377Q==
+"@babel/types@^7.29.18":
+  version "7.29.18"
+  resolved "https://registry.yarnpkg.com/@babel/types/-/types-7.29.18.tgz#a00bedd2847e7daa2ad3195b43bd7bbccc3313e2"
+  integrity sha512-mE7CnaDw8d6YZeACu9N6OVAI/XJ0G4QmWGBfQ0jC+1UOvZheAwPeygLhDZ1sCce9lR4q/NuCfa4r6Jqs86Mgcg==
   dependencies:
     "@babel/helper-string-parser" "^7.29.17"
     "@babel/helper-validator-identifier" "^7.29.17"
@@ -715,9 +715,9 @@ cypress-wait-until@^3.0.2:
   integrity sha512-iemies796dD5CgjG5kV0MnpEmKSH+s7O83ZoJLVzuVbZmm4lheMsZqAVT73hlMx4QlkwhxbyUzhOBUOZwoOe0w==
 
 cypress@^16.0.0:
-  version "16.5.0"
-  resolved "https://registry.yarnpkg.com/cypress/-/cypress-16.5.0.tgz#de8ddb47279ef31218a11093061438a5046a9900"
-  integrity sha512-Xteueb/7sei1XpovPoCgvCV1l8gcPFYeAjcjKLCVUttwniyI+5fsGgUGF3APyN5lmZ8WMcGue8mWVI5PuTYOAg==
+  version "16.5.1"
+  resolved "https://registry.yarnpkg.com/cypress/-/cypress-16.5.1.tgz#29f5da3706176d025f6d3e74ccba2c70ba68f932"
+  integrity sha512-zKJQmgiF8ADn6i9kzgv2RaJqUr26JIEWNk/MwcPXE9Wnv1Ekq43oTvT/FGnrcEBCgez5Y+GGDzmvdUpZWiJ2xg==
   dependencies:
     "@cypress/request" "^4.0.0"
     "@cypress/xvfb" "^1.2.4"
@@ -904,11 +904,11 @@ eslint-plugin-chai-friendly@^1.2.1:
   integrity sha512-mV3EOJLDr8+L+LS8uCkP711fnNHz+4PsmPyz18xwkvjJwfLRlnx0Eu6CFnb5B+dW5ahoav2jVer2KFYsmIuv3A==
 
 eslint-plugin-cypress@^7.0.1:
-  version "7.2.0"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-cypress/-/eslint-plugin-cypress-7.2.0.tgz#407b9c7f765960ed2328556b965a0edee55350a1"
-  integrity sha512-R3PMPaQyVvscLo9ZgDNl4S2FSdqroBv3kagMZK/iS7uoji0hzku6TpUmhGL3POSU/Phn+gbMA6Dk2agvTBY+lA==
+  version "7.2.1"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-cypress/-/eslint-plugin-cypress-7.2.1.tgz#ed82b006362e50593e353ea7d8059279cef13bcc"
+  integrity sha512-gWTiviFV3BwiOcePshcf925IZoH1WlSL/4tHFdPhmt7TjSMpDlQO61WKUaXDYSd5oJz0Src8quAQGl97VFAmhA==
   dependencies:
-    globals "^17.14.0"
+    globals "^17.15.0"
 
 eslint-scope@^9.1.2:
   version "9.1.2"
@@ -1276,7 +1276,7 @@ global-dirs@^3.0.0:
   dependencies:
     ini "2.0.0"
 
-globals@^17.14.0:
+globals@^17.15.0:
   version "17.15.0"
   resolved "https://registry.yarnpkg.com/globals/-/globals-17.15.0.tgz#7d310b41777bcaa28fd4dfe893d6cf0c9250ca49"
   integrity sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==
@@ -1673,9 +1673,9 @@ minimatch@^10.2.2:
     brace-expansion "^5.0.8"
 
 minimatch@^11.0.5:
-  version "11.0.11"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.11.tgz#4fd14693ea2b301972b21eef21b489af4cedd5ff"
-  integrity sha512-GGZfWn3zoRfFgA8C/jQuw2NYC9NRF8T9NpQARab2t1QDZg5zTnfOMtq/1RzIVv0/L5AAdtEZOguGVfQYCws6bQ==
+  version "11.0.12"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.12.tgz#39457022d518aa122861b4506288d7b26ea63eaa"
+  integrity sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==
   dependencies:
     "@isaacs/nonrecursive-glob-match" "^1.1.0"
     brace-expansion "^5.0.12"
