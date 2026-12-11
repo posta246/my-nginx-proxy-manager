@@ -297,9 +297,9 @@ bare-events@^2.5.4, bare-events@^2.7.0:
   integrity sha512-FA6flBh37AHHzhKco3xneGIfGYaMiPw1D5mn7SlWkqV/QLLqi46ZOSzULnaiATntxshiB1OAdte+B1bHnIw38Q==
 
 bare-fs@^4.8.2:
-  version "4.8.8"
-  resolved "https://registry.yarnpkg.com/bare-fs/-/bare-fs-4.8.8.tgz#435ee702b3426426a86c413f02a5e300eb6b8d77"
-  integrity sha512-T98Fau5GoDAgsg4nansBou+tJrDEb5Ros1x4IxEcfnYQqTk+mLA6GAh+lxfCcNo3mtGxIQ8eWPD4K/Wr6dIqmg==
+  version "4.10.0"
+  resolved "https://registry.yarnpkg.com/bare-fs/-/bare-fs-4.10.0.tgz#09875bc9a79d6f59b44f60fc041565eee09d8fe3"
+  integrity sha512-ETg4YPgkd8qKr3cgtcMMTgz0+Fk2szCuRpCnyKSfHKx8KsRwJrwMBNXkq80OU6o80O4o9iFe7+TYsAhB3UlaVw==
   dependencies:
     bare-events "^2.5.4"
     bare-path "^3.0.0"
