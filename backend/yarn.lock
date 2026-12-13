@@ -2204,9 +2204,9 @@ split2@^4.1.0:
   integrity sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==
 
 sql-escaper@^1.10.0:
-  version "1.10.4"
-  resolved "https://registry.yarnpkg.com/sql-escaper/-/sql-escaper-1.10.4.tgz#b82da0dd869ee5e799dae147685e7c1d9621622d"
-  integrity sha512-N7yM4fnRHBTiy6F2NZgwVRau+8SHEr6aoX+0tmb/p92syWReq8Tcgxh+H0+muUQoSPAqkDvowDXcOUxrNjosAw==
+  version "1.10.5"
+  resolved "https://registry.yarnpkg.com/sql-escaper/-/sql-escaper-1.10.5.tgz#c4b296ffba66a5c843548a379e575fd279984ffa"
+  integrity sha512-DotNgN3M23/3vqZnryYwphKRx5gzKLgc/9jVQ73ZaD3JkgTvqLJh2dc+pXH//EbLbvORU9ibedWFbKUN389EFg==
 
 sqlite3@^6.0.1:
   version "6.0.1"
