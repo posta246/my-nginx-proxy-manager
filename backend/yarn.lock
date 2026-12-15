@@ -1475,9 +1475,9 @@ ms@^2.1.1, ms@^2.1.3:
   integrity sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==
 
 mysql2@^3.24.4:
-  version "3.26.6"
-  resolved "https://registry.yarnpkg.com/mysql2/-/mysql2-3.26.6.tgz#423a1040eef97920d8d0072e04158b0937e908b0"
-  integrity sha512-Yspjv8EiJ/L5e7F4I/bOGyMBr46WMRlEwouEBQPmZmGoYVwbAPLcgJC8ebULQ9kmTguLoB9YwKWGCTfJeDPg7g==
+  version "3.27.0"
+  resolved "https://registry.yarnpkg.com/mysql2/-/mysql2-3.27.0.tgz#9271e3e61333d8c610eb241e9b03cf2099b5d875"
+  integrity sha512-KpQtTHxL5zxnAgkxeTGxqD7IJozLIXleWLXw814ic07jY/+1N6r2CFjdvzdwGmN8hmKRbkFzWSPigEhpubliLw==
   dependencies:
     aws-ssl-profiles "^1.1.2"
     generate-function "^2.3.1"
@@ -1504,9 +1504,9 @@ negotiator@~0.6.4:
   integrity sha512-vW9jHoEh5h9LhFq1ty5UHkTKj41A4KXFxNhGt9NjLgftg+90zM0JztED16gRa9p+b/8R36ACwBTomlsQVgXnFQ==
 
 netmask@^2.0.2:
-  version "2.1.2"
-  resolved "https://registry.yarnpkg.com/netmask/-/netmask-2.1.2.tgz#9add90fa594a8ac199a21a28ed812bdc5c1abe6c"
-  integrity sha512-In/qjEgPWP3EEKRBrATKSHRCcempKN/gUl97rrB1mTreVQfvPGthTJVwNXwbQHtIzzLf1bYyh8M50xpeYk0r6Q==
+  version "2.1.3"
+  resolved "https://registry.yarnpkg.com/netmask/-/netmask-2.1.3.tgz#90468be959b1aada61233b8f6d132f753340aef6"
+  integrity sha512-kyhQjDqtI6i5blau5urEL5I3q0uJlowDrLiRwxv4o2gJ/6lnjsZFBLp+HLf8tWva6vyjEvaaUtcu1Tn3p8Y5fQ==
 
 node-abi@^3.3.0:
   version "3.104.0"
@@ -1920,9 +1920,9 @@ querystring@0.2.0:
   integrity sha512-X/xY82scca2tau62i9mDyU9K+I+djTMUsvwf7xnUX5GLvVzgJybOJf4Y6o9Zx3oJK/LSXg5tTZBjwzqVPaPO2g==
 
 quickjs-wasi@^3.0.0:
-  version "3.7.1"
-  resolved "https://registry.yarnpkg.com/quickjs-wasi/-/quickjs-wasi-3.7.1.tgz#ba39cb3daab3165127dad478b1859d41c6f5ddbd"
-  integrity sha512-AvvDOUb3vKb58DvoR3CdzbstkgKyJEnIbGWSACDfN/2KoSGIGnqEVC2/7XNF4erCPs3i6sHtJO9xFWzIMb8R/Q==
+  version "3.10.0"
+  resolved "https://registry.yarnpkg.com/quickjs-wasi/-/quickjs-wasi-3.10.0.tgz#040ea5a429f46fbcd1a88eab9ea505704427ce20"
+  integrity sha512-+qCDxjbYcxIuIeIv0M/LTL7tePYFwvEhmuhZzhAzjLUtWQLkNE+UVOC+rBQXUXiK0hl4E8gAYk9UjWYSWk8Vqw==
 
 range-parser@^1.2.1:
   version "1.3.0"
