@@ -865,11 +865,11 @@
     "@tanstack/table-core" "9.3.1"
 
 "@tanstack/solid-virtual@^3.13.52":
-  version "3.14.1"
-  resolved "https://registry.yarnpkg.com/@tanstack/solid-virtual/-/solid-virtual-3.14.1.tgz#89e468298d16923494aa0a8dee74483ce928ecb3"
-  integrity sha512-4fEEUJ0Um8roNb0AMcEbuf/mPrwICrtOyWRjNJe8Iz49WyF42APyFJ/jEo9J/O2/8/unOcyvd1Nm2AmpO6Gjnw==
+  version "3.14.3"
+  resolved "https://registry.yarnpkg.com/@tanstack/solid-virtual/-/solid-virtual-3.14.3.tgz#e55f9757c36d2dda35939bafbc2b37b4fde2209c"
+  integrity sha512-/qbRhSr4VwNS5l1ew4KiXs48fOl/8KKGkXBWKVHuoGluxO99pjKSNQBWPMFCMnUOJci5IMii8+0390ob1Tt9qg==
   dependencies:
-    "@tanstack/virtual-core" "3.21.1"
+    "@tanstack/virtual-core" "3.22.1"
 
 "@tanstack/store@0.11.3", "@tanstack/store@^0.11.2":
   version "0.11.3"
@@ -883,10 +883,10 @@
   dependencies:
     "@tanstack/store" "^0.11.2"
 
-"@tanstack/virtual-core@3.21.1":
-  version "3.21.1"
-  resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.21.1.tgz#c27eaa9a792b444aaa2a9e87e157019bd8dc46dd"
-  integrity sha512-a8sbZw5RCeum96phlHMsVxbVscSdnP0lgqrWy17/L6U7j4Pgk9CSB0rSP0P6ouXsV37iqUWDM4aFFe0k5S+2ng==
+"@tanstack/virtual-core@3.22.1":
+  version "3.22.1"
+  resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.22.1.tgz#ef644c46dcd0da82bf7d5aa8fb560d18ffe37226"
+  integrity sha512-2J0eSn/KcSCY9uhKQ9FjCKX3itD2U3rHDbI1cJt6c+0VmQI8Al1urfRsUsRlSS7KuFB4iKNdxg870nazEGUW8A==
 
 "@testing-library/dom@^10.4.1":
   version "10.4.2"
@@ -2615,16 +2615,16 @@ react-qr-code@^2.2.0:
     qrcode-generator "^2.0.4"
 
 react-router-dom@^7.18.2:
-  version "7.18.7"
-  resolved "https://registry.yarnpkg.com/react-router-dom/-/react-router-dom-7.18.7.tgz#d3b95d5387b0563c8f602c5b63f2c0366b58fdfc"
-  integrity sha512-EBWBKV1TjvScebAIvidowN0Bfh9Bg7p54IDBRVJkFXz0wBKTBblDNLxUvCewx/GdzTiC7VWV/MOjWqsLWEMygA==
+  version "7.18.8"
+  resolved "https://registry.yarnpkg.com/react-router-dom/-/react-router-dom-7.18.8.tgz#e04faa6e0695b8038edfb94407e2692ed18e0c2f"
+  integrity sha512-tBoMzcF25ShzymD2MtGwU7DZ08PXebgwGbHXS2VZS13Y0Ghm0K0cKxire4/WFaPxcZlpNFJNpa4byabt6l1sAQ==
   dependencies:
-    react-router "7.18.7"
+    react-router "7.18.8"
 
-react-router@7.18.7:
-  version "7.18.7"
-  resolved "https://registry.yarnpkg.com/react-router/-/react-router-7.18.7.tgz#cd05e26d2e1797057c79108a55dff1b4edcc81cb"
-  integrity sha512-nXl672FFobymVY/Ywbo0DnlXV/+VXOB5pOslCeuVqoegwwL7sau2yASdyGoWHvPRxAoqUBrAiFZRdli4nT7Wow==
+react-router@7.18.8:
+  version "7.18.8"
+  resolved "https://registry.yarnpkg.com/react-router/-/react-router-7.18.8.tgz#8e94adc67be423225d6bcf8bee5d73fed17d9b5d"
+  integrity sha512-LnPnMZTy6gMR7HWjFAC30coppvwdLOfLgjG0qCkagWg5lc6mwlZngf1UxIW4iONj/DM91q+uttSr4w298Jytsw==
   dependencies:
     cookie "^1.0.1"
     set-cookie-parser "^2.6.0"
