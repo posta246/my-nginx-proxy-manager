@@ -3,9 +3,9 @@
 
 
 "@apidevtools/json-schema-ref-parser@^16.0.2", "@apidevtools/json-schema-ref-parser@^16.0.3":
-  version "16.1.3"
-  resolved "https://registry.yarnpkg.com/@apidevtools/json-schema-ref-parser/-/json-schema-ref-parser-16.1.3.tgz#e5d6c472db1d02401f5acb9e37e52c30854f4d53"
-  integrity sha512-Assoz4nT2KbRUeZKoeK0NE7bEO8TsuGoHvCAk7pogBvTAMAleg01kNCUuPLrW7W3vpL5rIDDdDAdVPnlMhzZeg==
+  version "16.1.4"
+  resolved "https://registry.yarnpkg.com/@apidevtools/json-schema-ref-parser/-/json-schema-ref-parser-16.1.4.tgz#896fbead23d0d1b69c292534fd78164144ca9c71"
+  integrity sha512-Mu11itAa3lGZloZgEkTXjffNbMpvy6J0kdAyWPTs1n2ufw6k2eqzQkUfj2Yr6vFDgl9DDd4MZm50QaY/bxPzWQ==
   dependencies:
     js-yaml "^5.6.0"
 
@@ -106,9 +106,9 @@
     minipass "^7.0.4"
 
 "@noble/hashes@^2.2.0", "@noble/hashes@^2.4.0":
-  version "2.5.0"
-  resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-2.5.0.tgz#c427384e9fd0a766ae8861c7576efeb565dc75a2"
-  integrity sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==
+  version "2.5.1"
+  resolved "https://registry.yarnpkg.com/@noble/hashes/-/hashes-2.5.1.tgz#28ca68ac4244b2f989330d09c70d9d9e28acf594"
+  integrity sha512-mhnBGOEFngMqupzVZ3fN0kiDrb5SMM9mXnG3FE4FlUSR+wRlaUr1P5GGvTc7aaiZfW5ZtDwPMILuy7IyNpIE4g==
 
 "@otplib/core@13.6.0":
   version "13.6.0"
