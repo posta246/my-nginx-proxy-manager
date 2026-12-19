@@ -17,11 +17,11 @@
     picocolors "^1.1.1"
 
 "@babel/generator@^7.29.20":
-  version "7.29.20"
-  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.20.tgz#4f27b63cd118b34cbd0966c2fee3899454340916"
-  integrity sha512-CP+d9PAZ0DAhU0XitSac0Nv8867k1NdTyR1z/YLha+kKLpW+E7NPciCK4nvV7H7rebRxpiWPoawM6FFT/61Buw==
+  version "7.29.21"
+  resolved "https://registry.yarnpkg.com/@babel/generator/-/generator-7.29.21.tgz#bb0eb8fcf0a0c326f3ea09d7d2716fe9c4526ded"
+  integrity sha512-XTvECOgxeSxxAn7QIbxC9yVz/FfQ1V3OTu/KXvPMT3oueG3BOHToGVlvRRt2FYV+dXiecxQ5Cc+MbcbQ8QKaBw==
   dependencies:
-    "@babel/parser" "^7.29.20"
+    "@babel/parser" "^7.29.21"
     "@babel/types" "^7.29.20"
     "@jridgewell/gen-mapping" "^0.3.12"
     "@jridgewell/trace-mapping" "^0.3.28"
@@ -50,10 +50,10 @@
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.20.tgz#fbb7abf9d8433efa16b4c207082af32eb8a556a3"
   integrity sha512-k1kpe/n+l8pQW3pgxjRZQbnesfk1DSQpVV7pQ98VEe0EtK4LD79cFg576z6epzA/5WsKv5Gm866TD2tkH2+kvA==
 
-"@babel/parser@^7.29.17", "@babel/parser@^7.29.20":
-  version "7.29.20"
-  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.20.tgz#aeedf846f5196a099fc4754c21286b9538dd18bf"
-  integrity sha512-hp/uLQa2Si2A8J2gOh0q6rWHuJq3krhqPS9NiTUKj4VNZrnvNd+Dicy+Ot0uJTVKc63XLZnny0Rg9KdUZLvHKQ==
+"@babel/parser@^7.29.17", "@babel/parser@^7.29.20", "@babel/parser@^7.29.21":
+  version "7.29.21"
+  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.21.tgz#3b40ae07c86aa42d23a8914ca97fca63f0544db2"
+  integrity sha512-PBD4t1z/yythmTKxpfqMBzoILri96GfWiGk/oB9N6D9dRdX+8MRgv7SWuS2JKGMgqzPv8OmCRjQndxa0y9km7Q==
   dependencies:
     "@babel/types" "^7.29.20"
 
@@ -295,68 +295,68 @@
   resolved "https://registry.yarnpkg.com/@floating-ui/utils/-/utils-0.2.13.tgz#ddb77625ae341489dbb7ec477889fe340974fbbb"
   integrity sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==
 
-"@formatjs/cli-native-darwin-arm64@1.1.46":
-  version "1.1.46"
-  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-darwin-arm64/-/cli-native-darwin-arm64-1.1.46.tgz#7c47c2a66bc650a2712968ae26673c7e39897403"
-  integrity sha512-Bh9hAUhRvGRzzETc5Z+MYwVINfhB6TI8UPTZU5rH6v+pnQHS5gp1H+BaJZDPd6EANT/AfrqlzYAp4KSz6Pu19w==
-
-"@formatjs/cli-native-darwin-x64@1.1.14":
-  version "1.1.14"
-  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-darwin-x64/-/cli-native-darwin-x64-1.1.14.tgz#814851d63bd94344681bc770ed4ed2e1655a2e32"
-  integrity sha512-IjWk1tKyxCiD6VWrnc4wkmCIkJ0EMVCeG9snyHvMNL3zT3IM2Gp9AVVECS0I/7MhxQEbC87ArUjUTYp2ZclHlQ==
-
-"@formatjs/cli-native-freebsd-x64@1.1.7":
-  version "1.1.7"
-  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-freebsd-x64/-/cli-native-freebsd-x64-1.1.7.tgz#c8282b6688dca5f4355591378637807c22bd2bab"
-  integrity sha512-kOZsGUskqrgsw1tCYfC4LkLHQJjxvPAsz1Li3LTK5KQtXR1G2n/keIM+jnOqy786v2AjvFBoSQWNiXjI1FPT8Q==
-
-"@formatjs/cli-native-linux-arm64-musl@1.0.44":
-  version "1.0.44"
-  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-linux-arm64-musl/-/cli-native-linux-arm64-musl-1.0.44.tgz#e1cecd4b1991a8d9da25c31fa576999cfc0a7c7e"
-  integrity sha512-4/2J9oJhUqaJWXj/HrILIBiDXOmXDoPSzs9GAVELx6hXI4158skjym6tSCfMG5xL6duw41gHjYsBvGJS+24u7A==
-
-"@formatjs/cli-native-linux-arm64@1.2.46":
-  version "1.2.46"
-  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-linux-arm64/-/cli-native-linux-arm64-1.2.46.tgz#6d5692065ce946351a298716fa900f5101221901"
-  integrity sha512-z3z2JgwzOJDwfDTxOMQerERGJdyGhyaXC+2By1ttCI6AZxNPeC/4U3lHlsS0Fh5uzdZYOXAmgc9uclwYJp8OpA==
-
-"@formatjs/cli-native-linux-x64-musl@1.0.44":
-  version "1.0.44"
-  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-linux-x64-musl/-/cli-native-linux-x64-musl-1.0.44.tgz#4dd3ac07ccb49cd66be66a1bfbdaf6a7257ad046"
-  integrity sha512-CcKaZSAm/4sx33PWlDbR/VnoYMVx1kWIB2ci8YYvQ8xexLzv3z55oTxT2Bpx2ZojWflVVYrVBP37OI6gmuWRzw==
-
-"@formatjs/cli-native-linux-x64@1.1.46":
-  version "1.1.46"
-  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-linux-x64/-/cli-native-linux-x64-1.1.46.tgz#a82d6e156f6995396072f612ac23be2d6e6afea6"
-  integrity sha512-WjH21UzuAOKoRkHvSyBHoUSTgJbymqpBo6W/BsqKx0e6n5mZt0CvLqihkT5x7YADkBK7ygTuwJ4YDD/o3fApyA==
-
-"@formatjs/cli-native-win32-arm64@1.1.14":
-  version "1.1.14"
-  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-win32-arm64/-/cli-native-win32-arm64-1.1.14.tgz#dd07d542a73b44737628080891a2c406dc3119f3"
-  integrity sha512-u20YthA27nzYhBkBlytLeuN6IJXCv9ga+1wfg9q5KHhUoxvfwmMLTfjqONXQYurYOiCiU7+6HH/ztKGWcHPjRg==
-
-"@formatjs/cli-native-win32-x64@1.1.47":
+"@formatjs/cli-native-darwin-arm64@1.1.47":
   version "1.1.47"
-  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-win32-x64/-/cli-native-win32-x64-1.1.47.tgz#be9ad2b574cef0a752c03faa01f98d5e0ef07323"
-  integrity sha512-QgLx+iFLh6IER/T90H/HOp2FgBB3CGVY5Ske1lPPUtDYl9CMd9pdzKpUvZywpWN42r1ertespsyf88j+5+m6tA==
+  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-darwin-arm64/-/cli-native-darwin-arm64-1.1.47.tgz#2fdd43042c680d9648bfcc947a429889d27018ce"
+  integrity sha512-v1xFn/2BmWZPwr5W3xkb+Zr5aci1vs7j6hcSpL4llIu+XODas/1smtjE1xNV/LxlmEccVTUGrz98JUGWt2bufQ==
+
+"@formatjs/cli-native-darwin-x64@1.1.15":
+  version "1.1.15"
+  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-darwin-x64/-/cli-native-darwin-x64-1.1.15.tgz#7e218c0bb2b8f7b18e223813eba9158be56c3dbe"
+  integrity sha512-rKtFBmp6RRwx8tlkVnG/ZEXm0iQU/ocGeIQprlQFifbOpr2ggozfTd6bMSOUKMOLm4TTv5gNWw8aysfoRRW7XQ==
+
+"@formatjs/cli-native-freebsd-x64@1.1.8":
+  version "1.1.8"
+  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-freebsd-x64/-/cli-native-freebsd-x64-1.1.8.tgz#2ed353a0d52d039ffbfd5ec99f2fb6cbc7a685e0"
+  integrity sha512-iqwgRk6GJAlAfk+ra8pU5LmL5zZkntSCDK38QN+4DyCN++USXjY+igOwzikGEQbuxCZBWgrhwNp5PacVp2VyEQ==
+
+"@formatjs/cli-native-linux-arm64-musl@1.0.45":
+  version "1.0.45"
+  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-linux-arm64-musl/-/cli-native-linux-arm64-musl-1.0.45.tgz#31e3c13786b1c689c7eca8620bd27024acbb8c69"
+  integrity sha512-t2NVj3CunvESufirZ+H1058KrSsgcXPBvcvmWiKPBQE0RSjRl8/xRpc/h4SSp2ZrPqsJR8fZr4grFmJvrJl7fg==
+
+"@formatjs/cli-native-linux-arm64@1.2.47":
+  version "1.2.47"
+  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-linux-arm64/-/cli-native-linux-arm64-1.2.47.tgz#5ecc074d5cb69a8a98450d36569635f6c5806be4"
+  integrity sha512-hEGo4hwWpDtCe6x3O1dpBYJZ1kK7sCAvDrNLra6buRNXm805Oa35uPUS2DALdbp5W2Uirw6JHG4HnvUmLWFAng==
+
+"@formatjs/cli-native-linux-x64-musl@1.0.45":
+  version "1.0.45"
+  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-linux-x64-musl/-/cli-native-linux-x64-musl-1.0.45.tgz#66dac33e3b4f4d1651ce9d2e0b2ae18988b96c3b"
+  integrity sha512-u7cEDdaaR0E0stfEEw9xKVGhDx3vP3IJ+YUlSuFUdv04bWZW0lsQlBitSWWLp1I9d8FzRqOgAd9Dd0881FBtjA==
+
+"@formatjs/cli-native-linux-x64@1.1.47":
+  version "1.1.47"
+  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-linux-x64/-/cli-native-linux-x64-1.1.47.tgz#8b1827f85c9c5ec1d6580c254af7c286dcc8c26d"
+  integrity sha512-Y43LrYEutE7lhbB9HBQbj9hIVeqA+Ox01BR+CpDunHQsT9E+BuJOEaAXbaLrYIEaoG9xEQUEXD/tKX/S5xvt+Q==
+
+"@formatjs/cli-native-win32-arm64@1.1.15":
+  version "1.1.15"
+  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-win32-arm64/-/cli-native-win32-arm64-1.1.15.tgz#d5a85525dde0b8d520ab1fcb75a1a3a6cb226b2e"
+  integrity sha512-wc1oxjvV29/vCnQTdLq8NdSGBd8UxHF3RoM+40S0Trlgf8LNL/ZY33MarkZuee1aWeiUrNrgq/S0TFtsoSx1hA==
+
+"@formatjs/cli-native-win32-x64@1.1.48":
+  version "1.1.48"
+  resolved "https://registry.yarnpkg.com/@formatjs/cli-native-win32-x64/-/cli-native-win32-x64-1.1.48.tgz#b6b409621246441b9049926e6a0c693609a2b4df"
+  integrity sha512-UQYwwgRdff2UHvw6JXEQkz1eTj0cz0a0/E+31fyMQeDd+n8M9FYQNziDswWBE1BVFHOtoHU+n5v/Lez3lnZJhQ==
 
 "@formatjs/cli@^6.16.19":
-  version "6.23.8"
-  resolved "https://registry.yarnpkg.com/@formatjs/cli/-/cli-6.23.8.tgz#e3d4d5a76f09a436733ae3c76ba3b064d205d946"
-  integrity sha512-CyCKdDWKxdvJM3YhQxEgjtjn+KhdIghIsMH2nHP1JmAC9QM+rGcLKw13LBAQcnVfFGs4tTz9FunGoz3mVOaZHQ==
+  version "6.24.0"
+  resolved "https://registry.yarnpkg.com/@formatjs/cli/-/cli-6.24.0.tgz#0b5495f85bd2fe50e7b3338e770da57aea80441f"
+  integrity sha512-Q8FoE0kaccJXWiKkMuXLiR9vrkjour6cM7ss3v7Ja6jPGNXGxREuGoKUg+EX+k9fSOnLH1WD7+buTF8eMO9wmw==
   dependencies:
     "@emnapi/core" "2.0.0-beta.6"
     "@emnapi/runtime" "2.0.0-beta.6"
   optionalDependencies:
-    "@formatjs/cli-native-darwin-arm64" "1.1.46"
-    "@formatjs/cli-native-darwin-x64" "1.1.14"
-    "@formatjs/cli-native-freebsd-x64" "1.1.7"
-    "@formatjs/cli-native-linux-arm64" "1.2.46"
-    "@formatjs/cli-native-linux-arm64-musl" "1.0.44"
-    "@formatjs/cli-native-linux-x64" "1.1.46"
-    "@formatjs/cli-native-linux-x64-musl" "1.0.44"
-    "@formatjs/cli-native-win32-arm64" "1.1.14"
-    "@formatjs/cli-native-win32-x64" "1.1.47"
+    "@formatjs/cli-native-darwin-arm64" "1.1.47"
+    "@formatjs/cli-native-darwin-x64" "1.1.15"
+    "@formatjs/cli-native-freebsd-x64" "1.1.8"
+    "@formatjs/cli-native-linux-arm64" "1.2.47"
+    "@formatjs/cli-native-linux-arm64-musl" "1.0.45"
+    "@formatjs/cli-native-linux-x64" "1.1.47"
+    "@formatjs/cli-native-linux-x64-musl" "1.0.45"
+    "@formatjs/cli-native-win32-arm64" "1.1.15"
+    "@formatjs/cli-native-win32-x64" "1.1.48"
 
 "@formatjs/fast-memoize@3.1.7":
   version "3.1.7"
@@ -795,16 +795,16 @@
     "@popperjs/core" "^2.11.8"
 
 "@tabler/icons-react@^3.46.0":
-  version "3.59.0"
-  resolved "https://registry.yarnpkg.com/@tabler/icons-react/-/icons-react-3.59.0.tgz#dc55887ad3d391cd918e6ac553a1b42129f173d7"
-  integrity sha512-k/S/Zg63ev0F4OjJba7GmwYizExSORBFmE/iMf5ZJeQa8EycCoMOBWNBL8uxVDqBm2jOTY4qniOoRswVN+Cllw==
+  version "3.60.0"
+  resolved "https://registry.yarnpkg.com/@tabler/icons-react/-/icons-react-3.60.0.tgz#80ac8d3b9bcdda7e96c3f531e5d25e6a4b0a8a5f"
+  integrity sha512-A9FnJKTUQV76akd5hs+v6VdyJYa7fm6lJqzHAuRovCnB2a0S4F9CaM5awhazHiP9JSGk+hGHBj4WZs0X7g5MEQ==
   dependencies:
-    "@tabler/icons" "3.59.0"
+    "@tabler/icons" "3.60.0"
 
-"@tabler/icons@3.59.0":
-  version "3.59.0"
-  resolved "https://registry.yarnpkg.com/@tabler/icons/-/icons-3.59.0.tgz#68dd8264bf5340553ddbff6cbd9117299e3483fe"
-  integrity sha512-NKtHK6GgS2Q6ZwG7PuWyW4omrB57EgxfU202OM6SH6HYff176egrf9k990Q9Ccz7FODPfEMMaA+iPqN6jNiM+w==
+"@tabler/icons@3.60.0":
+  version "3.60.0"
+  resolved "https://registry.yarnpkg.com/@tabler/icons/-/icons-3.60.0.tgz#08b184e39c188a2bea18a3417de5e862f279a8f7"
+  integrity sha512-2oeGU2JMCYa8H4jBDmXYRywgKJokKq649wlYFK4M0u0yCYciPKNTujL8O+ENF/wIqviI3nECRvv9s5Yy7nrjhQ==
 
 "@tanstack/match-sorter-utils@^9.1.2":
   version "9.2.6"
@@ -813,40 +813,40 @@
   dependencies:
     remove-accents "0.5.0"
 
-"@tanstack/query-core@5.108.8":
-  version "5.108.8"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.8.tgz#9d1cd62c35a9ff1f63acbc3ce5c6913ce73b5ed4"
-  integrity sha512-oApytzRNEEVTo+dA+a0vWyhFyQ5ohCo/4en6mSbm6pAdfB1jt2UAlIndfQXdaIyiup9RC8c5kd7UoRzQqQWUkQ==
+"@tanstack/query-core@5.108.9":
+  version "5.108.9"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-core/-/query-core-5.108.9.tgz#52e7004e32025bfd2419d5e4c48cff9066c5ee5f"
+  integrity sha512-ymbA7PTXmWQPAxCnw6FyOzsQuUQih6RbA0SE3hUIVitjIbgR0uni2RBg/hmCs5TiPJlQTidtDfwK6DRUrb7zRw==
 
-"@tanstack/query-devtools@5.108.8":
-  version "5.108.8"
-  resolved "https://registry.yarnpkg.com/@tanstack/query-devtools/-/query-devtools-5.108.8.tgz#a84fee920cd8f28e67719e8b48f8f38fc10f80a2"
-  integrity sha512-Ft/tgz0+bGs4EOHFrYqLNRIQYF8keDJ8AXfLcYVCSz8XIGj9kj5ay5IDKy4dpUPkGIUrqZePVoGWO7ifLgJ/Pg==
+"@tanstack/query-devtools@5.108.9":
+  version "5.108.9"
+  resolved "https://registry.yarnpkg.com/@tanstack/query-devtools/-/query-devtools-5.108.9.tgz#de0457a722dae5c283111b71021a774697fd3ff1"
+  integrity sha512-cEFjN67tCiIZnEZF+DxtBJPzcgmbkoC4MTe841uyyTsEAbeY2XvPNc808oUETRsLXLrOCSOsVe5P5MyU/TXakA==
   dependencies:
     "@kobalte/core" "^0.13.14"
     "@solid-primitives/keyed" "^1.5.3"
     "@solid-primitives/resize-observer" "^2.2.0"
     "@solid-primitives/storage" "^1.3.11"
     "@tanstack/match-sorter-utils" "^9.1.2"
-    "@tanstack/query-core" "5.108.8"
+    "@tanstack/query-core" "5.108.9"
     "@tanstack/solid-virtual" "^3.13.52"
     solid-js "^1.9.20"
     solid-transition-group "^0.2.3"
     superjson "^2.2.6"
 
 "@tanstack/react-query-devtools@^5.101.4":
-  version "5.108.8"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query-devtools/-/react-query-devtools-5.108.8.tgz#09312163ae3de5d6cd28f0c9cab3f22a8c3bda9c"
-  integrity sha512-PnPoMT6en+ZF0xGvpOWwXNaFlWlP56FBUychXbhisXg3BG9ZEEX6LYivMZXVEiMtDxFdytSeTBj1+iRRnuNCIQ==
+  version "5.108.9"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-query-devtools/-/react-query-devtools-5.108.9.tgz#4dc02dcd3da203adc2c695bb34c21389b8d805aa"
+  integrity sha512-beqxNtVyCv5BkairWsNS8moazD0KfgiVjehbviAeYjJq2xmDjP/8p2JEFfPI7kUXFk4c5JgmDYvyPzyDGF+8yg==
   dependencies:
-    "@tanstack/query-devtools" "5.108.8"
+    "@tanstack/query-devtools" "5.108.9"
 
 "@tanstack/react-query@^5.102.8":
-  version "5.108.8"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.8.tgz#f18e1b3e52869202ecee391ae81fb3ef2b3471c5"
-  integrity sha512-SR6awJE2mGumbo3n2qRa77YNYkMAczyeuDPuHPhnXGZNb5V48zEz2w2i9Lk9vXFwqNU6IAuOnkSGC8ytft5erg==
+  version "5.108.9"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-query/-/react-query-5.108.9.tgz#e2e3faca8349382cac921dd5516269d8bdb41b6b"
+  integrity sha512-YXyY8FDAJhBCoHvvHjbNCHsjIOgUMNMMmzrV+SMGzkMrLtxFOgPP7C0bvtEOQhYFmNqWVQa07xf93IbaX8aiww==
   dependencies:
-    "@tanstack/query-core" "5.108.8"
+    "@tanstack/query-core" "5.108.9"
 
 "@tanstack/react-store@^0.11.2":
   version "0.11.4"
@@ -865,11 +865,11 @@
     "@tanstack/table-core" "9.3.1"
 
 "@tanstack/solid-virtual@^3.13.52":
-  version "3.14.3"
-  resolved "https://registry.yarnpkg.com/@tanstack/solid-virtual/-/solid-virtual-3.14.3.tgz#e55f9757c36d2dda35939bafbc2b37b4fde2209c"
-  integrity sha512-/qbRhSr4VwNS5l1ew4KiXs48fOl/8KKGkXBWKVHuoGluxO99pjKSNQBWPMFCMnUOJci5IMii8+0390ob1Tt9qg==
+  version "3.14.4"
+  resolved "https://registry.yarnpkg.com/@tanstack/solid-virtual/-/solid-virtual-3.14.4.tgz#5bf5f39c60027d89a51784e4ea1d88aacd1ef773"
+  integrity sha512-L8NDsTId2nXohJ0akkQctmuRGMKup03tbfn4EEkZvTWeAWfiofsQ5ZYVsJ2VGUVicYFgE5CwhKaVHWrvc0lHGg==
   dependencies:
-    "@tanstack/virtual-core" "3.22.1"
+    "@tanstack/virtual-core" "3.22.2"
 
 "@tanstack/store@0.11.3", "@tanstack/store@^0.11.2":
   version "0.11.3"
@@ -883,10 +883,10 @@
   dependencies:
     "@tanstack/store" "^0.11.2"
 
-"@tanstack/virtual-core@3.22.1":
-  version "3.22.1"
-  resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.22.1.tgz#ef644c46dcd0da82bf7d5aa8fb560d18ffe37226"
-  integrity sha512-2J0eSn/KcSCY9uhKQ9FjCKX3itD2U3rHDbI1cJt6c+0VmQI8Al1urfRsUsRlSS7KuFB4iKNdxg870nazEGUW8A==
+"@tanstack/virtual-core@3.22.2":
+  version "3.22.2"
+  resolved "https://registry.yarnpkg.com/@tanstack/virtual-core/-/virtual-core-3.22.2.tgz#2bd051f6fee1be0b166ea9a535fc75d8c674f876"
+  integrity sha512-z/4l0ofpCPSTQPOlKp7BEzCr0ojvKwjJ1RYadtgILUqhTM15hsRPJ5nCKCWRiphZzqT9tBJjBD+Ol81FgK+PCg==
 
 "@testing-library/dom@^10.4.1":
   version "10.4.2"
@@ -3247,9 +3247,9 @@ why-is-node-running@^2.3.0:
     stackback "0.0.2"
 
 ws@^8.21.0:
-  version "8.23.3"
-  resolved "https://registry.yarnpkg.com/ws/-/ws-8.23.3.tgz#de8dc65285510808b1bd50e0378763d41ebfc74a"
-  integrity sha512-ezVYJPCegmCKBHT601xMRCmEkPIfkpOPwDjbAtrqG2JTYl5BlJgC5EUDoHRCq81oSMoqA0Tr0S4pns1xtL+PSg==
+  version "8.23.4"
+  resolved "https://registry.yarnpkg.com/ws/-/ws-8.23.4.tgz#b941c4bfdb8c3c2388b522115b31de6044acc734"
+  integrity sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==
 
 yaml@^1.10.0:
   version "1.10.3"
