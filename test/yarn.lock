@@ -2169,9 +2169,9 @@ supports-color@^8.1.1:
     has-flag "^4.0.0"
 
 systeminformation@^5.33.16:
-  version "5.33.36"
-  resolved "https://registry.yarnpkg.com/systeminformation/-/systeminformation-5.33.36.tgz#31fecf077caaeeed979edaf2654348f69f276c4a"
-  integrity sha512-cPmTxg3ARqxnNK2daZpBxj/cFvihOHHWi2XE+1tW+tAByXw/CCkm4G3iF3NWyIPlvahRlRW8U0QT1EfnkZZezg==
+  version "5.33.37"
+  resolved "https://registry.yarnpkg.com/systeminformation/-/systeminformation-5.33.37.tgz#01052b805b5d177dfd678b681b3c4446e2d3e0c0"
+  integrity sha512-AD6ZqS80XmeJ5mb3CvANDoii31hAtbCpVGnSgJxCUjiLXiKZY3fnUz68pkGXqJCWTnRl0zkN/7sy5/FomLkbog==
 
 tar@^7.5.13:
   version "7.5.24"
