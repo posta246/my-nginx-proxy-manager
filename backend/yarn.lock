@@ -1509,9 +1509,9 @@ netmask@^2.0.2:
   integrity sha512-kyhQjDqtI6i5blau5urEL5I3q0uJlowDrLiRwxv4o2gJ/6lnjsZFBLp+HLf8tWva6vyjEvaaUtcu1Tn3p8Y5fQ==
 
 node-abi@^3.3.0:
-  version "3.106.0"
-  resolved "https://registry.yarnpkg.com/node-abi/-/node-abi-3.106.0.tgz#8fc16b647f2dc1ec058dc6bee6fa149c3cd229fb"
-  integrity sha512-+CZnaXAsONVtIsB75KZUvNNFnhyUsG8lpAO2Xq5zfLWFjEHNWSQNq6N+aBsqTX32gvCNCtCIrSZL9uNiU1rfJQ==
+  version "3.107.0"
+  resolved "https://registry.yarnpkg.com/node-abi/-/node-abi-3.107.0.tgz#12bc66ebd2dfd73f056a06b69e1e3ae5eff7b8ce"
+  integrity sha512-9rVZaxaRpY989jQiFYX0MApfv+WClSEQRf3iVk0fDCRmXLvhDhs8JxY0pW7YZZTkuTFeTpteCUAYWnx23w4IBA==
   dependencies:
     semver "^7.3.5"
 
