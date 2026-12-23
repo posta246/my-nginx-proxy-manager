@@ -942,9 +942,9 @@ micromark-util-types@^2.0.0:
   integrity sha512-oxB2Ik03hI0gv+VNn9tnh1t1YEe9MDPptViAEgfdf3YQHsn0pzGTgCdlSCJXcwhqm8phaEuM7zeEu3QQzVBrPg==
 
 minisearch@^7.1.1:
-  version "7.2.0"
-  resolved "https://registry.yarnpkg.com/minisearch/-/minisearch-7.2.0.tgz#3dc30e41e9464b3836553b6d969b656614f8f359"
-  integrity sha512-dqT2XBYUOZOiC5t2HRnwADjhNS2cecp9u+TJRiJ1Qp/f5qjkeT5APcGPjHw+bz89Ms8Jp+cG4AlE+QZ/QnDglg==
+  version "7.3.0"
+  resolved "https://registry.yarnpkg.com/minisearch/-/minisearch-7.3.0.tgz#52c287ca4576916427662b9b646b444fee1160c5"
+  integrity sha512-dFOn261UbRa6cNNnqBCclMQhxfsCKj1RoiYADll9z38mk0Usk791AASyc3iznUCXTmzRu7W0Gpd+tQJ6hlzKdQ==
 
 mitt@^3.0.1:
   version "3.0.1"
