@@ -334,9 +334,9 @@ base64-js@^1.3.1:
   integrity sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==
 
 basic-ftp@^6.2.4:
-  version "6.2.7"
-  resolved "https://registry.yarnpkg.com/basic-ftp/-/basic-ftp-6.2.7.tgz#1b187b84bb4cc2244a532953ea59a8f4cd0b5154"
-  integrity sha512-Cw5t1OsEGHOavakzsfzH/5Ap6I3/rTgQt/UdFyeknTlteVZCck/JY9RFdLHkkA8/WX1quaPDoEEeZKRL9h+dAw==
+  version "6.2.8"
+  resolved "https://registry.yarnpkg.com/basic-ftp/-/basic-ftp-6.2.8.tgz#2229b6ac6c98f37a7b19fb48cf5fab187e975617"
+  integrity sha512-LSrBgbjPkOP/C3UxYDFajpp9SI3A2TdXIl7LpUDDvHXwo6BCXLWBYQijkOKKLDdBFZxGSsxf+x+lD05/9MrL+w==
 
 batchflow@^0.4.0:
   version "0.4.0"
@@ -2204,9 +2204,9 @@ split2@^4.1.0:
   integrity sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==
 
 sql-escaper@^1.10.0:
-  version "1.10.5"
-  resolved "https://registry.yarnpkg.com/sql-escaper/-/sql-escaper-1.10.5.tgz#c4b296ffba66a5c843548a379e575fd279984ffa"
-  integrity sha512-DotNgN3M23/3vqZnryYwphKRx5gzKLgc/9jVQ73ZaD3JkgTvqLJh2dc+pXH//EbLbvORU9ibedWFbKUN389EFg==
+  version "1.10.6"
+  resolved "https://registry.yarnpkg.com/sql-escaper/-/sql-escaper-1.10.6.tgz#245bc02a89c92dc0acc59d89697205a319ac0276"
+  integrity sha512-ayQ91lFQje78cQMzDTJnJiFIQ3qP/VCKOhvIobRibXZ1jKdkRdi9Wvwa+iecG3dXjvB3L3Fce9SVBSTiQppYLA==
 
 sqlite3@^6.0.1:
   version "6.0.1"
