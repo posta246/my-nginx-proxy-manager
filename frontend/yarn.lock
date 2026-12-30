@@ -789,16 +789,16 @@
     "@popperjs/core" "^2.11.8"
 
 "@tabler/icons-react@^3.46.0":
-  version "3.63.0"
-  resolved "https://registry.yarnpkg.com/@tabler/icons-react/-/icons-react-3.63.0.tgz#c2c9651f37d70a18b57bb39f3d81d19d0722b89b"
-  integrity sha512-GhdnTa2BjcCWEXCXmoREVQcr3PSpNeH9AqL80ov5CmwFKyGrVs2GSHJh0nisZzcBJgy1Wa0OzrIoJnChpexoWw==
+  version "3.64.0"
+  resolved "https://registry.yarnpkg.com/@tabler/icons-react/-/icons-react-3.64.0.tgz#ecf10123933dec84d5f76d731cf7009d9b9e01ac"
+  integrity sha512-QCL0vXKdQtkS9Gxp/ob/Py4uZ8jXwKT0NlfMpvsMnr8gtPiZpnPiqzpez7Khtkl4Ac6/QhCE5ijQZ/tXrZrhhg==
   dependencies:
-    "@tabler/icons" "3.63.0"
+    "@tabler/icons" "3.64.0"
 
-"@tabler/icons@3.63.0":
-  version "3.63.0"
-  resolved "https://registry.yarnpkg.com/@tabler/icons/-/icons-3.63.0.tgz#99b957ea5aec4acc8f2b52af375ccb29dac0fdff"
-  integrity sha512-r4mLjJeDReV3eTjfX2EHiaD7tP0k/5QkoOlBFAdmg+xQKWBVQ0hLvH/LVts6apcgV4cccvz0DYzt36rJa1C6WA==
+"@tabler/icons@3.64.0":
+  version "3.64.0"
+  resolved "https://registry.yarnpkg.com/@tabler/icons/-/icons-3.64.0.tgz#58172bea8b6a8f417c91d60872b12d7756b8fc14"
+  integrity sha512-m+HyW4yDcWhYY1nwFvSvgwx4rjKiGmPKLXsjfW3+WqMNfmOVybBRRwamQ7f6V1Da4DaLWN72To6KOgD/3G/huA==
 
 "@tanstack/match-sorter-utils@^9.1.2":
   version "9.2.6"
@@ -1171,9 +1171,9 @@
   integrity sha512-0BQ3HkAHHlKLSp1qRvf3SUhGpGsDuhB/jgFw75guyqbxJqEaS0Cw/VFO8i2nHglJUzQCRtMMR/IBAKE3ETMC4g==
 
 "@uiw/react-textarea-code-editor@^3.1.1":
-  version "3.1.3"
-  resolved "https://registry.yarnpkg.com/@uiw/react-textarea-code-editor/-/react-textarea-code-editor-3.1.3.tgz#74e0ace20408af9c77930dd877a34274df46a8c2"
-  integrity sha512-R9u0h4IoRpFJWjIP/w7rGnEX6rhIS68WmTn2PdG+btgmyfctENC54AXqWVagkC4pPx2I01Z2+bmYJHVLLAM1IA==
+  version "3.1.4"
+  resolved "https://registry.yarnpkg.com/@uiw/react-textarea-code-editor/-/react-textarea-code-editor-3.1.4.tgz#0cf75eb3c5f3b1ac50f4a59472511572ec85ce54"
+  integrity sha512-UTRLrTxmJAetRH63OgYtTq3G/bonpRQOeLYPfNAaS432h5N+1fnKezt0bHPOyvPWZ42o5tbJ1eqJagfi+WaKvQ==
   dependencies:
     "@babel/runtime" "^7.18.6"
     rehype "~13.0.0"
@@ -1408,9 +1408,9 @@ cosmiconfig@^7.0.0:
     yaml "^1.10.0"
 
 country-flag-icons@*, country-flag-icons@^1.6.20:
-  version "1.6.20"
-  resolved "https://registry.yarnpkg.com/country-flag-icons/-/country-flag-icons-1.6.20.tgz#aa6f36104568993f9cd43e7da283f9b7d0a802cc"
-  integrity sha512-py8JiEKzjhYw6HPJ0L7SxLgCYim36UPRTZX43/kqGueUCZLSvnrqAiwW8HtQibur7mdkFQUkjOgdK+o/9FBtaw==
+  version "1.6.22"
+  resolved "https://registry.yarnpkg.com/country-flag-icons/-/country-flag-icons-1.6.22.tgz#f52f6ff66f49283877a6add3716ad8936570746b"
+  integrity sha512-yCKhjLWS/LOzwhhowiMDdjKqhCdWZSoF59NallmQdwqnidhmrrlFrPFgbu2GzhnuKqDtVhfFPwk14suoomsNvg==
 
 css.escape@^1.5.1:
   version "1.5.1"
