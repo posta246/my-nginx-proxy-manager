@@ -224,10 +224,10 @@
   dependencies:
     minipass "^7.0.4"
 
-"@isaacs/nonrecursive-glob-match@^1.1.14":
-  version "1.1.14"
-  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.14.tgz#9e00a89a7b2e5a6c961d438708c6bee4e174cee9"
-  integrity sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==
+"@isaacs/nonrecursive-glob-match@^1.1.15":
+  version "1.1.15"
+  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.15.tgz#3e7b69a0a80810c81f70c3323bbce4388eed9b1a"
+  integrity sha512-k5L4bTNYePBv0vodIwXOLYyhJRHKI+V0imNgqVNZSAPf7m7Lsrt+4LwmiPAUAkFeNl/d5/V9c59S/IPSreedNg==
 
 "@jc21/cypress-swagger-validation@^0.3.2":
   version "0.3.2"
@@ -1618,9 +1618,9 @@ log-update@^6.1.0:
     wrap-ansi "^9.0.0"
 
 lru-cache@^11.0.0:
-  version "11.6.8"
-  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.6.8.tgz#5f6330a8b417537b1a00a002371a5b179ff2e11c"
-  integrity sha512-i5hM0ZXY5JtjWdztpdosleuUR+K6aeGoSVFH/Z7lDjIqUnnBtE/2HtDUvlunLvWM1o/iGRUmjzV6mN1iDgtCyA==
+  version "11.6.9"
+  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.6.9.tgz#c5a477eeccd3a5da398fbe39354b00300f2c0e14"
+  integrity sha512-S9Si6keZAP3+JCmr+SK2GnQlSatozVlPCuiZfo5/afBiDKVBfn1f7m5W2VcAk5IgeztzvsfM7Qe8ndF4f5F+jQ==
 
 math-intrinsics@^1.1.0:
   version "1.1.0"
@@ -1684,11 +1684,11 @@ minimatch@^10.2.2:
     brace-expansion "^5.0.8"
 
 minimatch@^11.0.5:
-  version "11.0.31"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.31.tgz#0ed6471cfdd89d4ea5cf999582a5f8fc65d6ca76"
-  integrity sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==
+  version "11.0.33"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.33.tgz#91028d3b896cfebc27c00d646cefb2d50d8ddcf2"
+  integrity sha512-c3tJtUdqWVMukGJK5Zuw5Ch4dWm3iUYV6+dnHEiAoXedMbXpXBJiP21ZOiUOlYQmsgvORlVZih5gVlDqGQ0ddw==
   dependencies:
-    "@isaacs/nonrecursive-glob-match" "^1.1.14"
+    "@isaacs/nonrecursive-glob-match" "^1.1.15"
     brace-expansion "^5.1.6"
 
 minimist@^1.2.8:
@@ -2187,9 +2187,9 @@ supports-color@^8.1.1:
     has-flag "^4.0.0"
 
 systeminformation@^5.33.16:
-  version "5.33.47"
-  resolved "https://registry.yarnpkg.com/systeminformation/-/systeminformation-5.33.47.tgz#f9288ca98f04d02ae64f0df6fae818ddf15b4f81"
-  integrity sha512-R+z397LyktrWevfplrKROit2DyX2UNcRf+C0+NiBL+8V9KsTB8089b5zmSOzts623GLPK/uqIRwTdYU71hQ07Q==
+  version "5.33.48"
+  resolved "https://registry.yarnpkg.com/systeminformation/-/systeminformation-5.33.48.tgz#e7ce36a1cf9241594db8652d123435f05257fe25"
+  integrity sha512-7qZDXEC26iTgxbzE1S01LRlMWIpB2EyAzOTHnItP95tN8pdteVvqMssZuEpA+gEZIuTwkPInPeRURm5NNrP2QA==
 
 tar@^7.5.13:
   version "7.5.24"

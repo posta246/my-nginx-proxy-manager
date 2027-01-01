@@ -3,9 +3,9 @@
 
 
 "@apidevtools/json-schema-ref-parser@^16.0.2", "@apidevtools/json-schema-ref-parser@^16.1.10":
-  version "16.1.12"
-  resolved "https://registry.yarnpkg.com/@apidevtools/json-schema-ref-parser/-/json-schema-ref-parser-16.1.12.tgz#042fc754cdffa47dd49a8cde26d1da0ff8bd296d"
-  integrity sha512-Y+H3dDL5qLQLn3PGRXANVfqPb8d/T270HqWZ+sROy6yhfFlUCaCLyO8Mx4uJiTxCgc0JX4src9Q/1vMu4JI56A==
+  version "16.1.15"
+  resolved "https://registry.yarnpkg.com/@apidevtools/json-schema-ref-parser/-/json-schema-ref-parser-16.1.15.tgz#0361fd2204ddb86db0e0380ee410a090a3fa14b1"
+  integrity sha512-Rcp20WyOkU0DgnKEaBfOcFipIulwD5tNGvEmQGLZ9U0z0DCUnbSt/PbUL5ZfevWbU69HEMHxLhUj92ljJ33ecg==
   dependencies:
     js-yaml "^5.6.0"
 
@@ -105,10 +105,10 @@
   dependencies:
     minipass "^7.0.4"
 
-"@isaacs/nonrecursive-glob-match@^1.1.14":
-  version "1.1.14"
-  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.14.tgz#9e00a89a7b2e5a6c961d438708c6bee4e174cee9"
-  integrity sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==
+"@isaacs/nonrecursive-glob-match@^1.1.15":
+  version "1.1.15"
+  resolved "https://registry.yarnpkg.com/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.15.tgz#3e7b69a0a80810c81f70c3323bbce4388eed9b1a"
+  integrity sha512-k5L4bTNYePBv0vodIwXOLYyhJRHKI+V0imNgqVNZSAPf7m7Lsrt+4LwmiPAUAkFeNl/d5/V9c59S/IPSreedNg==
 
 "@noble/hashes@^2.2.0", "@noble/hashes@^2.4.0":
   version "2.5.1"
@@ -644,10 +644,10 @@ crc32-stream@^7.0.1:
     crc-32 "^1.2.0"
     readable-stream "^4.0.0"
 
-data-uri-to-buffer@8.0.1:
-  version "8.0.1"
-  resolved "https://registry.yarnpkg.com/data-uri-to-buffer/-/data-uri-to-buffer-8.0.1.tgz#ffa245182455c09f6d6fa6f58855e627f1f8e05f"
-  integrity sha512-uQpz2DxniOjAe35bl540vz44jsMwmcVN5Spn3b7/GlvZIo1jZRp6nCmk7cPzn2xDkhEZC5RYb0ffAuwlXRjyuw==
+data-uri-to-buffer@8.0.2:
+  version "8.0.2"
+  resolved "https://registry.yarnpkg.com/data-uri-to-buffer/-/data-uri-to-buffer-8.0.2.tgz#269d67545366b67ed5087c5928b2437721cd2d33"
+  integrity sha512-JIiqyAvOQVTr/do0+i7dRhmXyozpwVuzlAT+shy3/Nv7wXTRKKTT53fPP8SsAd/RjDXU6YGuCosZlM30yte86A==
 
 db-errors@^0.2.3:
   version "0.2.3"
@@ -1047,13 +1047,13 @@ get-proto@^1.0.1:
     dunder-proto "^1.0.1"
     es-object-atoms "^1.0.0"
 
-get-uri@8.0.4:
-  version "8.0.4"
-  resolved "https://registry.yarnpkg.com/get-uri/-/get-uri-8.0.4.tgz#85a579e94c3a820a830f9a762b362abf7b1e4e8c"
-  integrity sha512-3hrrHmQCU5IxMBn+gSnGS5CG8xniUpolTFzldTv/ucNWCfoxiYt0uxdr/u2PeSw+cHP3teDMiywTqQDQevXXJw==
+get-uri@8.0.5:
+  version "8.0.5"
+  resolved "https://registry.yarnpkg.com/get-uri/-/get-uri-8.0.5.tgz#87fa83db371a058674649f8f6aa3c518de265b78"
+  integrity sha512-Y4qHAjgfbR8xVzxgq/+DSL/FKju1asYR4RZa04FKJr42p4/Qu6b+oJVv/V4zT04h/nx5TU2C8QCqUbvPL+gkzw==
   dependencies:
     basic-ftp "^6.2.4"
-    data-uri-to-buffer "8.0.1"
+    data-uri-to-buffer "8.0.2"
     debug "^4.3.4"
 
 getopts@2.3.0:
@@ -1456,11 +1456,11 @@ minimatch@^10.2.2:
     brace-expansion "^5.0.8"
 
 minimatch@^11.0.1:
-  version "11.0.31"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.31.tgz#0ed6471cfdd89d4ea5cf999582a5f8fc65d6ca76"
-  integrity sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==
+  version "11.0.33"
+  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-11.0.33.tgz#91028d3b896cfebc27c00d646cefb2d50d8ddcf2"
+  integrity sha512-c3tJtUdqWVMukGJK5Zuw5Ch4dWm3iUYV6+dnHEiAoXedMbXpXBJiP21ZOiUOlYQmsgvORlVZih5gVlDqGQ0ddw==
   dependencies:
-    "@isaacs/nonrecursive-glob-match" "^1.1.14"
+    "@isaacs/nonrecursive-glob-match" "^1.1.15"
     brace-expansion "^5.1.6"
 
 minimist@^1.2.0, minimist@^1.2.3:
@@ -1690,14 +1690,14 @@ p-try@^2.0.0:
   resolved "https://registry.yarnpkg.com/p-try/-/p-try-2.2.0.tgz#cb2868540e313d61de58fafbe35ce9004d5540e6"
   integrity sha512-R4nPAVTAU0B9D35/Gk3uJf/7XYbQcyohSKdvAxIRSNghFl4e71hVoGnBNQz9cWaXxO2I10KTC+3jMdvvoKw6dQ==
 
-pac-proxy-agent@9.1.4:
-  version "9.1.4"
-  resolved "https://registry.yarnpkg.com/pac-proxy-agent/-/pac-proxy-agent-9.1.4.tgz#a510eb66dc7583b4a29459f06402e822daca6b1d"
-  integrity sha512-RvS0OIG6f1UO/gUsxsmaDkwNQ18Nwi3nra0yCCO/AmDW3qeg23eVtEKXAUhGAeZtDASun83/bFvy2KeuJB7R7A==
+pac-proxy-agent@9.1.5:
+  version "9.1.5"
+  resolved "https://registry.yarnpkg.com/pac-proxy-agent/-/pac-proxy-agent-9.1.5.tgz#15fd04879ccd643d9c7e6bfd9194c1e607f64bee"
+  integrity sha512-sTYHhPYW3zWikaFyOGOWdOvNtnHgREfDa9BLKi3CW4gtL83tcXOAYv8+G0fXlOzlVvqOBVqzX3Xb5dgaOTjHHQ==
   dependencies:
     agent-base "9.0.1"
     debug "^4.3.4"
-    get-uri "8.0.4"
+    get-uri "8.0.5"
     http-proxy-agent "9.1.1"
     https-proxy-agent "9.1.2"
     pac-resolver "9.0.4"
@@ -1906,16 +1906,16 @@ proxy-agent-negotiate@1.1.1:
   integrity sha512-fkaDmvPmDRIOfY4K0yL8fa/o+Cs1OtPN6TL9W/vRB69Ez5X4Mi3oqAMAv0ZgMRx/dEU3Jj2du5B40lodq14IKA==
 
 proxy-agent@^8.0.2:
-  version "8.0.6"
-  resolved "https://registry.yarnpkg.com/proxy-agent/-/proxy-agent-8.0.6.tgz#fc08cdff7a8565dea6dee1b42b0ec71fba610206"
-  integrity sha512-84UtWphs8Q4R7GvwN3u7GBmEZPsUFMLko2B87j8vk3Z8OgfAacOnEVXjwtZwVOQXO5ij2UQdmbfP2fsTyA+Dfg==
+  version "8.0.7"
+  resolved "https://registry.yarnpkg.com/proxy-agent/-/proxy-agent-8.0.7.tgz#10fada9c5bcb2e4e987b1191cd3c934df04b7b7f"
+  integrity sha512-BvzTOisQEXEA/jmyJKq3F2TyExz3SsLyk9zxk4n/znKk5WoGzbn6GCrsVOgePLdwVwTX6c3KZfLBwh65T6bxSw==
   dependencies:
     agent-base "9.0.1"
     debug "^4.3.4"
     http-proxy-agent "9.1.1"
     https-proxy-agent "9.1.2"
     lru-cache "^7.14.1"
-    pac-proxy-agent "9.1.4"
+    pac-proxy-agent "9.1.5"
     proxy-from-env "^2.0.0"
     socks-proxy-agent "10.1.1"
 
