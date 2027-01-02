@@ -1253,9 +1253,9 @@ isexe@^4.0.0:
   integrity sha512-FFUtZMpoZ8RqHS3XeXEmHWLA4thH+ZxCv2lOiPIn1Xc7CxrqhWzNSDzD+/chS/zbYezmiwWLdQC09JdQKmthOw==
 
 js-yaml@^5.6.0:
-  version "5.6.2"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.2.tgz#eb10649a999799cf8564de745dbf0e15165c8bda"
-  integrity sha512-sdRI1lX9CcF2TGbGBgpzy7A4+IBwOKVtasPmXuU/L/vrW2IJABgSUpsZu0+N1OoSSsIgarWLaFCR7VvqQv2/5w==
+  version "5.7.0"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.7.0.tgz#2320f969980715fef690367d69adbd3d1b327913"
+  integrity sha512-CA3rknHSGShsUUTKqxYOFiED5LyEVufr5trNeTW7N3Ex+blpzZ4q7z0Ltqal0mZBoJYpWr++A89Rz6JSTPTaEg==
   dependencies:
     argparse "^3.0.3"
 
@@ -1535,9 +1535,9 @@ negotiator@~0.6.4:
   integrity sha512-vW9jHoEh5h9LhFq1ty5UHkTKj41A4KXFxNhGt9NjLgftg+90zM0JztED16gRa9p+b/8R36ACwBTomlsQVgXnFQ==
 
 netmask@^2.0.2:
-  version "2.1.3"
-  resolved "https://registry.yarnpkg.com/netmask/-/netmask-2.1.3.tgz#90468be959b1aada61233b8f6d132f753340aef6"
-  integrity sha512-kyhQjDqtI6i5blau5urEL5I3q0uJlowDrLiRwxv4o2gJ/6lnjsZFBLp+HLf8tWva6vyjEvaaUtcu1Tn3p8Y5fQ==
+  version "2.1.4"
+  resolved "https://registry.yarnpkg.com/netmask/-/netmask-2.1.4.tgz#aab6be29ca3f0ed7fd13cab7a93ca5b549529915"
+  integrity sha512-pqeTuAqovSCluehV9nhv2ZERHe81fE/FRhPwY5Q4ont3SkeUWcg3FvUzMJqk9bO4ryFGvCAr+bnsTPGEWxJUAg==
 
 node-abi@^3.3.0:
   version "3.107.0"
